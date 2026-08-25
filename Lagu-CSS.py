@@ -2,7 +2,7 @@ import time
 import sys
 
 lyrics = [
-    ("\nAku butuh perhatian",0.2),( "tapi tak kau hiraukan", 0.2),
+    ("Aku butuh perhatian",0.2),( "tapi tak kau hiraukan", 0.2),
     ("Aku butuh kasih sayang",0.2),("tapi tak kau berikan", 0.20),
     ("Aku mau di manja-manja ",0.2),("manja-manja", 0.10),
     ("Tapi kamu cuek-cuek aja", 0.10),
